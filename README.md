@@ -50,8 +50,8 @@ Access the deployed dashboard here:
 
 ```bash
 # Clone the repository
-git clone https://github.com/UBC-MDS/DSCI-532_2026_15_WorldEducation.git
-cd DSCI-532_2026_15_WorldEducation
+git clone https://github.com/canadasung/ubc-dsci532-world-education.git
+cd ubc-dsci532-world-education
 
 # Create and activate the conda environment
 conda env create -f environment.yml
@@ -62,8 +62,8 @@ conda activate 532
 
 ```bash
 # Clone the repository
-git clone https://github.com/UBC-MDS/DSCI-532_2026_15_WorldEducation.git
-cd DSCI-532_2026_15_WorldEducation
+git clone https://github.com/canadasung/ubc-dsci532-world-education.git
+cd ubc-dsci532-world-education
 
 # Create a virtual environment (optional but recommended)
 python -m venv venv
